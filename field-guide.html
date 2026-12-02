@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet PlanetJumper's four factions and learn about its maps, contracts, armor, weapons and signature abilities.">
+  <meta name="description" content="A PlanetJumper manual covering the four factions, galaxy progression, maps, enemies, contracts, gear and abilities.">
   <title>Field Guide · PlanetJumper</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="preview/data.js"></script>
+  <script defer src="preview/rules.js"></script>
+  <script defer src="field-guide.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -25,51 +28,93 @@
         <p>Four rivals divide the routes beyond Hearth. Pick your origin, learn who writes the contracts, and decide what to carry when you drop.</p>
         <nav class="guide-index" aria-label="Field guide sections">
           <a href="#factions">Factions</a>
+          <a href="#progression">Galaxy &amp; Economy</a>
           <a href="#maps">Maps</a>
+          <a href="#enemies">Enemies &amp; Bosses</a>
           <a href="#missions">Missions</a>
           <a href="#gear">Gear</a>
           <a href="#abilities">Abilities</a>
         </nav>
+        <noscript><p>Enable JavaScript to see the stat cards calculated from the Command Deck's game data.</p></noscript>
       </div>
     </div>
 
     <section id="factions" class="wrap guide-section">
       <h2>Factions</h2>
-      <p class="guide-lead">Your origin gives you a starting rig and a signature ability. The faction that owns the local station usually hires you against one of its rivals.</p>
+      <p class="guide-lead">Your origin gives you a starting rig and a signature ability. The faction that owns the local station usually hires you against one of its rivals. The values below are for a fresh campaign with its starter kit equipped.</p>
       <div class="faction-grid">
         <article class="faction-card vampires">
-          <img src="preview/art/pjovampf.png" width="128" height="128" alt="A Vampire mercenary in an oxblood-lit station" loading="lazy">
+          <div class="origin-portraits">
+            <img src="preview/art/pjovamp.png" width="128" height="128" alt="Vampire male origin portrait" loading="lazy">
+            <img src="preview/art/pjovampf.png" width="128" height="128" alt="Vampire female origin portrait" loading="lazy">
+          </div>
           <div>
             <h3>Vampires</h3>
             <p>Old-money families rule orbital estates built to stay in eclipse. Freight lifts lead down to velvet-lined clubs where estate runners and aristocrats share the dance floor. Vampires cast no reflection.</p>
             <p class="faction-edge">Fast movement and close-range fighting</p>
+            <dl class="guide-specs" data-rig="VAMPIRES"></dl>
           </div>
         </article>
         <article class="faction-card cyborgs">
-          <img src="preview/art/pjocybr.png" width="128" height="128" alt="A Cyborg athlete with a steel prosthetic in a workshop" loading="lazy">
+          <div class="origin-portraits">
+            <img src="preview/art/pjocybr.png" width="128" height="128" alt="Cyborg male origin portrait" loading="lazy">
+            <img src="preview/art/pjocybrf.png" width="128" height="128" alt="Cyborg female origin portrait" loading="lazy">
+          </div>
           <div>
             <h3>Cyborgs</h3>
             <p>Shop-floor engineers and rebuilt athletes share a station of open gantries. The crew that fixes your prosthetic between shifts might field it against you in the shop league that night.</p>
             <p class="faction-edge">Balanced field rig and kill-charged repair</p>
+            <dl class="guide-specs" data-rig="CYBORGS"></dl>
           </div>
         </article>
         <article class="faction-card daybreak">
-          <img src="preview/art/pjodawnf.png" width="128" height="128" alt="A Daybreak League mercenary in white rescue gear" loading="lazy">
+          <div class="origin-portraits">
+            <img src="preview/art/pjodawn.png" width="128" height="128" alt="Daybreak League male origin portrait" loading="lazy">
+            <img src="preview/art/pjodawnf.png" width="128" height="128" alt="Daybreak League female origin portrait" loading="lazy">
+          </div>
           <div>
             <h3>Daybreak League</h3>
             <p>The League runs rescue crews like varsity teams. Its pilots turn up in spotless white armor, haul you out of trouble on camera, and spend the ride home explaining how they'd run your station.</p>
             <p class="faction-edge">Heavy protection and a hard-hitting charge</p>
+            <dl class="guide-specs" data-rig="DAYBREAK"></dl>
           </div>
         </article>
         <article class="faction-card gravborn">
-          <img src="preview/art/pjograv.png" width="128" height="128" alt="A Gravborn salvage mercenary in the breaker yards" loading="lazy">
+          <div class="origin-portraits">
+            <img src="preview/art/pjograv.png" width="128" height="128" alt="Gravborn male origin portrait" loading="lazy">
+            <img src="preview/art/pjogravf.png" width="128" height="128" alt="Gravborn female origin portrait" loading="lazy">
+          </div>
           <div>
             <h3>Gravborn</h3>
             <p>Descended from high-gravity miners, these punk salvage clans trade and forge whatever they can pull from a wreck. They weld donor hulls into stations and turn the empty cargo bays into gig venues.</p>
             <p class="faction-edge">Field repairs and reusable gear</p>
+            <dl class="guide-specs" data-rig="GRAVBORN"></dl>
           </div>
         </article>
       </div>
+    </section>
+
+    <section id="progression" class="wrap guide-section">
+      <h2>Galaxy &amp; Economy</h2>
+      <div class="progression-layout">
+        <a class="capture" href="assets/star-map.png"><img src="assets/star-map.png" alt="Star chart with four colored faction territories and branching routes from Hearth" loading="lazy"></a>
+        <div>
+          <h3>Routes and rank</h3>
+          <p class="guide-note">The star chart doubles as a skill tree. Start at level 1 Hearth and jump one connected route at a time. Cross-links let you switch faction branches, and you can pass through uncleared worlds or jump back to earlier ports. Star Level runs from 1 to 50 and sets the threat, pay and the level of mission drops.</p>
+          <p class="guide-note">Finish every contract on a planet's board to collect its one-time <strong>+1 max HP</strong> and advance one Mercenary Rank. Each rank adds <strong>+2 max HP</strong> and <strong>+1 suit durability</strong>, so a board clear that raises your rank adds 3 max HP in total. An eligible equipped Grey kit can also be refitted up to the new rank.</p>
+        </div>
+      </div>
+      <div class="guide-pairs economy-grid">
+        <article class="guide-card"><h3>Market</h3><p>Spend credits on sidearms, including gear from other factions. Look for the heat-based Laser Pistol at Cinder. A weapon's model sets its Load, so a higher item level does not take another slot or point.</p></article>
+        <article class="guide-card"><h3>Service Bay</h3><p>Pay to repair worn gear, refill standard ammo and treat HP damage. Repair quotes account for the item's level. A broken suit or weapon needs replacement. Check what a sortie earned and what it cost before launching the next one.</p></article>
+      </div>
+      <h3 class="guide-subhead">Loot qualities</h3>
+      <ul class="quality-list">
+        <li><strong class="quality-grey">Grey · Standard</strong><span>The model's baseline stats.</span></li>
+        <li><strong class="quality-blue">Blue · Enhanced</strong><span>One modifier in the loot design. Cinder Vesper is the current salvage example.</span></li>
+        <li><strong class="quality-yellow">Yellow · Rare</strong><span>Planned rolls with two or three modifiers.</span></li>
+        <li><strong class="quality-gold">Gold · Unique</strong><span>Planned signature properties alongside two or three modifiers.</span></li>
+      </ul>
     </section>
 
     <section id="maps" class="wrap guide-section">
@@ -101,6 +146,68 @@
       <p class="guide-note"><strong>Planned environments.</strong> Desert relays, urban cargo districts, jungle ruins, lunar mines and three more faction station interiors.</p>
     </section>
 
+    <section id="enemies" class="wrap guide-section">
+      <h2>Enemies &amp; Bosses</h2>
+      <p class="guide-lead">The units below fight in the current build. Each sprite sheet shows its walk, attack, hit and collapse frames.</p>
+      <div class="guide-pairs">
+        <article class="guide-card enemy-card vampires">
+          <h3>Vampires</h3>
+          <div class="enemy-lineup">
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Estate Runner</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Velvet Razor</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Vesper Guard</figcaption></figure>
+          </div>
+          <p>Runners carry sidearms and bite up close. Razors close with finger blades while Guards brace for a carbine burst.</p>
+          <a class="guide-link" href="assets/enemies/vampires.png">Vampire animation sheet</a>
+        </article>
+        <article class="guide-card enemy-card cyborgs">
+          <h3>Cyborgs</h3>
+          <div class="enemy-lineup">
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Shop Hand</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Trackframe</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Linebacker</figcaption></figure>
+          </div>
+          <p>Shop Hands fire from a prosthetic arm. Trackframes rush on spring legs, and Linebackers haul belt-fed guns.</p>
+          <a class="guide-link" href="assets/enemies/cyborgs.png">Cyborg animation sheet</a>
+        </article>
+        <article class="guide-card enemy-card daybreak">
+          <h3>Daybreak League</h3>
+          <div class="enemy-lineup">
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Cadet</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Relay Ace</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Color Guard</figcaption></figure>
+          </div>
+          <p>Spot the Cadet's wrist buckler, the Relay Ace's track visor and the Color Guard's shoulder pennant and long rifle.</p>
+          <a class="guide-link" href="assets/enemies/daybreak.png">Daybreak animation sheet</a>
+        </article>
+        <article class="guide-card enemy-card gravborn">
+          <h3>Gravborn</h3>
+          <div class="enemy-lineup">
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Deck Rat</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Pit Skater</figcaption></figure>
+            <figure><div class="enemy-sprite" aria-hidden="true"></div><figcaption>Rivet Gunner</figcaption></figure>
+          </div>
+          <p>Deck Rats carry taped pistols and welded knuckles. Pit Skaters rush into shotgun range. Rivet Gunners fire slow bolts you can dodge.</p>
+          <a class="guide-link" href="assets/enemies/gravborn.png">Gravborn animation sheet</a>
+        </article>
+      </div>
+
+      <h3 class="guide-subhead">Boss concepts</h3>
+      <p class="guide-lead">These are encounter designs. The Vampire bosses have an in-engine sprite preview, and the campaign boss fights are still planned.</p>
+      <div class="progression-layout">
+        <figure>
+          <a class="capture" href="assets/enemies/vampire-bosses.png"><img src="assets/enemies/vampire-bosses.png" alt="The Doorman, Mother Vesper and the Eclipse Heir in an engine art test" loading="lazy"></a>
+          <figcaption>Vampire boss sprite test</figcaption>
+        </figure>
+        <dl class="guide-list boss-list">
+          <div><dt>Vampires</dt><dd>The Doorman guards a club entrance. Mother Vesper sings from a suspended cage. The Eclipse Heir duels beneath moving bands of sunlight.</dd></div>
+          <div><dt>Cyborgs</dt><dd>Scrimmage charges across a marked shop floor. The Pit Crew pairs a gunner with an overhead repair unit. Dean Dynamo fights in a turbine hall.</dd></div>
+          <div><dt>Daybreak League</dt><dd>Captain Halcyon runs a broadcast rescue drill. The Homecoming Queen fights from a victory float. The Commissioner signals arena hazards from the booth.</dd></div>
+          <div><dt>Gravborn</dt><dd>Auntie Clamp drives a scrap loader. Feedback Saint sends shockwaves through a cargo stage. Old Man Anchor drags a chain beneath a stripped hull.</dd></div>
+        </dl>
+      </div>
+    </section>
+
     <section id="missions" class="wrap guide-section">
       <h2>Missions</h2>
       <div class="guide-pairs">
@@ -111,45 +218,106 @@
         <article class="guide-card"><h3>Cinder Hunt</h3><p>Track three marked guards across the caldera and extract at Pad B. The guard's crate holds a Cinder Vesper you can bring back for salvage review.</p></article>
         <article class="guide-card"><h3>Cinder Holdout</h3><p>Fight three waves of Vesper Guards and fast-moving Velvet Razors around Pad A, then extract with what you recovered.</p></article>
       </div>
-      <p class="guide-note">Full completion pays the contract. Early extraction at the marked pad can save field salvage. Debrief is where you review what came back.</p>
+      <h3 class="guide-subhead">Extraction and salvage</h3>
+      <p class="guide-note">On a pad-based mission, finish the objectives and extract to earn pay, board credit and recovered loot. Extract early at the marked pad to bring back the field salvage you've collected. The contract stays open and pays nothing. If you die or abort away from the pad, you lose the field salvage. At Debrief, keep a recovered weapon or scrap it for credits.</p>
     </section>
 
     <section id="gear" class="wrap guide-section">
       <h2>Gear</h2>
-      <p class="guide-lead">Four open weapon slots let you mix types and factions. The origin's Load limit covers weapons, body armor, helmet and boots. Repair worn gear and resupply ammunition at the Service Bay.</p>
-      <div class="guide-pairs gear-grid">
+      <p class="guide-lead">Four open weapon slots let you mix types and factions. Weapons, body armor, helmets and boots all count toward your origin's Load limit.</p>
+      <h3 class="guide-subhead">Body armor</h3>
+      <p class="guide-lead">Durability measures how much wear a suit can take. Damage reduction (DR) lowers the durability spent on a hit. These are the starter values before any module modifiers.</p>
+      <div class="guide-pairs">
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjvecl-thumb.png" alt="" loading="lazy"></div>
+          <div><h4>Eclipse Suit</h4><p>Light Vampire body armor for a fast kit.</p><dl class="guide-specs" data-suit="VAMPIRES"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjcfst-thumb.png" alt="" loading="lazy"></div>
+          <div><h4>Workshop Suit</h4><p>Cyborg armor with balanced protection and mobility.</p><dl class="guide-specs" data-suit="CYBORGS"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjdfst-thumb.png" alt="" loading="lazy"></div>
+          <div><h4>Rescue Suit</h4><p>Daybreak's heavy armor soaks up the most wear.</p><dl class="guide-specs" data-suit="DAYBREAK"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjgfst-thumb.png" alt="" loading="lazy"></div>
+          <div><h4>Breaker Suit</h4><p>Gravborn mining armor with more mobility than the heavier suits.</p><dl class="guide-specs" data-suit="GRAVBORN"></dl></div>
+        </article>
+      </div>
+
+      <div class="guide-pairs gear-details">
         <article class="guide-card">
-          <h3>Armor &amp; fittings</h3>
+          <h3>Helmet and boot sets</h3>
+          <p>The build currently uses Surveyor H-2 and Coilglass H-7 helmets plus Springheel and Anchor boots. The full faction sets below include planned pieces.</p>
           <dl class="guide-list">
-            <div><dt>Eclipse Suit</dt><dd>Light Vampire body armor for a fast kit.</dd></div>
-            <div><dt>Workshop Suit</dt><dd>Cyborg field armor with balanced protection and mobility.</dd></div>
-            <div><dt>Rescue Suit</dt><dd>Daybreak's heavy body armor.</dd></div>
-            <div><dt>Breaker Suit</dt><dd>Salvaged mining armor made by the Gravborn.</dd></div>
-            <div><dt>Helmets and boots</dt><dd>Surveyor H-2 and Coilglass H-7 helmets. Springheel Boots and Anchor Boots.</dd></div>
-            <div><dt>Armor modules</dt><dd>Servo module, Bastion liner, Runner linkage and Tread braces modify movement, armor capacity or both.</dd></div>
+            <div><dt>Vampires</dt><dd>Nocturne Visor, Eclipse Suit, Springheel Boots</dd></div>
+            <div><dt>Cyborgs</dt><dd>Coilglass H-7, Workshop Suit, Trackframe Greaves</dd></div>
+            <div><dt>Daybreak League</dt><dd>Surveyor H-2, Rescue Suit, Anchor Boots</dd></div>
+            <div><dt>Gravborn</dt><dd>Welder Mk-I, Breaker Suit, Mag-Tread Boots</dd></div>
           </dl>
         </article>
         <article class="guide-card">
-          <h3>Weapons</h3>
+          <h3>Armor modules</h3>
+          <p>Fit a module into intact body armor. Bonuses are percentage-point changes to Move or Armor DR.</p>
           <dl class="guide-list">
-            <div><dt>Vesper Pistol</dt><dd>Light Vampire sidearm with a quick magazine reload.</dd></div>
-            <div><dt>Coil Pistol</dt><dd>Cyborg sidearm with a deep magazine and quick follow-up shots.</dd></div>
-            <div><dt>Cadet Pistol</dt><dd>Precise Daybreak sidearm with long reach and a small magazine.</dd></div>
-            <div><dt>Rivet Pistol</dt><dd>Hard-hitting Gravborn sidearm built for close work.</dd></div>
-            <div><dt>Cinder Vesper</dt><dd>Blue-quality salvage with a smaller magazine than the standard Vesper and more damage per shot.</dd></div>
-            <div><dt>Shotgun</dt><dd>Close-range spread weapon used in combat tests. It reloads a shell at a time.</dd></div>
-            <div><dt>Laser Pistol</dt><dd>Energy sidearm that builds heat instead of spending ammo. It cools while holstered.</dd></div>
+            <div><dt>Servo module</dt><dd data-module="arena.servo"></dd></div>
+            <div><dt>Bastion liner</dt><dd data-module="hearth.bastion"></dd></div>
+            <div><dt>Runner linkage</dt><dd data-module="cinder.runner"></dd></div>
+            <div><dt>Tread braces</dt><dd data-module="cinder.braces"></dd></div>
           </dl>
         </article>
       </div>
-      <p class="guide-note"><strong>Planned gear.</strong> Blades, automatics, rifles and heavy launchers broaden the arsenal. Energy variants use the same four weapon slots.</p>
+
+      <h3 class="guide-subhead">Weapons</h3>
+      <p class="guide-lead">The four faction pistols show their level 1 stats. The Cinder Vesper card shows the level and quality of the recovered weapon.</p>
+      <div class="guide-pairs">
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjic1.png" alt="" loading="lazy"></div>
+          <div><h4>Vesper Pistol</h4><p>Light Vampire sidearm with a quick magazine reload.</p><dl class="guide-specs" data-weapon="vesper-pistol"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjic3.png" alt="" loading="lazy"></div>
+          <div><h4>Coil Pistol</h4><p>Cyborg sidearm with a deep magazine and quick follow-up shots.</p><dl class="guide-specs" data-weapon="coil-pistol"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjic4.png" alt="" loading="lazy"></div>
+          <div><h4>Cadet Pistol</h4><p>Precise Daybreak sidearm with long reach and a small magazine.</p><dl class="guide-specs" data-weapon="cadet-pistol"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjic2.png" alt="" loading="lazy"></div>
+          <div><h4>Rivet Pistol</h4><p>Hard-hitting Gravborn sidearm built for close work.</p><dl class="guide-specs" data-weapon="rivet-pistol"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile enhanced"><img src="preview/art/pjic1.png" alt="" loading="lazy"></div>
+          <div><h4>Cinder Vesper <span class="quality-blue">· Blue</span></h4><p>Hits harder than the starter Vesper and trades away magazine capacity.</p><dl class="guide-specs" data-weapon="cinder-vesper"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjic5.png" alt="" loading="lazy"></div>
+          <div><h4>Shotgun <span class="guide-status">Combat prototype</span></h4><p>Close-range spread weapon that reloads a shell at a time. The named Gravborn shotgun in the planned catalog is the Breaker Scattergun.</p><dl class="guide-specs" data-weapon="shotgun"></dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile heat-tile" aria-hidden="true">HEAT</div>
+          <div><h4>Laser Pistol</h4><p>Each shot builds heat in place of spending ammo. It cools while holstered and wears down while overheated.</p><dl class="guide-specs" data-weapon="laser-pistol"></dl></div>
+        </article>
+      </div>
+      <p class="guide-note"><strong>Planned weapon families.</strong> Blades, automatics, rifles and heavy launchers broaden the arsenal. Energy variants use the same four weapon slots.</p>
+
+      <h3 class="guide-subhead">Specialty ammo <span class="guide-status">Planned</span></h3>
+      <p class="guide-lead">Each compatible weapon slot would select one ammo type for the sortie. The Service Bay refills standard rounds. Specialty packs are planned for Market stock and salvage.</p>
+      <ul class="quality-list">
+        <li><strong>Cinder</strong><span>Thermal rounds that can inflict a burn.</span></li>
+        <li><strong>Breaker</strong><span>Spends enemy armor durability faster.</span></li>
+        <li><strong>Cryo</strong><span>Can freeze eligible enemies briefly.</span></li>
+        <li><strong>Arc</strong><span>Ion rounds for pressuring shields and powered equipment.</span></li>
+      </ul>
     </section>
 
     <section id="abilities" class="wrap guide-section">
       <h2>Abilities</h2>
       <p class="guide-lead">The Command Deck shows each signature ability. Bite is playable in combat. The other signature effects below describe their intended behavior.</p>
       <div class="guide-pairs">
-        <article class="guide-card"><h3>Bite <span class="guide-status">Vampires</span></h3><p>Wind up a close-range strike that restores health when it connects.</p></article>
+        <article class="guide-card"><h3>Bite <span class="guide-status">Vampires · Playable</span></h3><p>Press Q for a close-range strike. It deals 42 base damage at rank 1, scales with mercenary rank and heals up to 20 HP based on damage actually dealt.</p><dl class="guide-specs"><div><dt>Windup</dt><dd>0.69 s</dd></div><div><dt>Recovery</dt><dd>4 s</dd></div></dl></article>
         <article class="guide-card"><h3>Nanobot Repair <span class="guide-status">Cyborgs</span></h3><p>Restore worn armor with built-in nanobots and recharge the ability through kills.</p></article>
         <article class="guide-card"><h3>Charge <span class="guide-status">Daybreak League</span></h3><p>Rush through enemies, dealing damage in your path and briefly becoming invulnerable.</p></article>
         <article class="guide-card"><h3>Field Repair <span class="guide-status">Gravborn</span></h3><p>Patch worn armor during a mission and get more from repair gear.</p></article>
