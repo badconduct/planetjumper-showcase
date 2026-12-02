@@ -58,10 +58,68 @@ figcaption { margin-top: .4rem; }
 .gallery .capture img { aspect-ratio: 4 / 3; object-fit: contain; }
 footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-wrap: wrap; color: var(--quiet); padding-block: 1.3rem; border-top: 1px solid var(--rim); font-size: .9rem; }
 
+.guide-link, .masthead a[aria-current="page"] { color: var(--accent); }
+.guide-intro {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  border-block: 1px solid var(--rim);
+  background: linear-gradient(90deg, #100e13 10%, #100e13e8 42%, #100e1370),
+    var(--deck) url("assets/orbit.png") center 64% / cover no-repeat;
+}
+.guide-intro h1 { font-size: clamp(3rem, 8vw, 6rem); }
+.guide-intro p { max-width: 36rem; color: var(--quiet); }
+.guide-index { margin-top: 1.5rem; gap: .5rem; }
+.guide-index a {
+  padding: .35rem .7rem;
+  border: 1px solid var(--rim);
+  background: #1c161c;
+  text-decoration: none;
+}
+.guide-section { padding-block: clamp(2.5rem, 5vw, 3.5rem); }
+.guide-section + .guide-section { border-top: 1px solid var(--rim); }
+.guide-lead { max-width: 55rem; color: var(--quiet); margin: 0 0 1.5rem; }
+.guide h3 { font-size: 1.2rem; line-height: 1.2; margin: 0; }
+.guide-card p, .faction-card p, .map-card p { color: var(--quiet); margin: .5rem 0 0; }
+.faction-grid, .guide-pairs, .map-grid { display: grid; gap: 1rem; }
+.faction-grid, .guide-pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.map-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.faction-card, .guide-card, .map-card { border: 1px solid var(--rim); background: #1a151b; }
+.faction-card {
+  display: grid;
+  grid-template-columns: minmax(5rem, 29%) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 2px solid var(--faction-accent);
+}
+.faction-card.vampires { --faction-accent: #efa293; }
+.faction-card.cyborgs { --faction-accent: #a6dbad; }
+.faction-card.daybreak { --faction-accent: #acd3ff; }
+.faction-card.gravborn { --faction-accent: #f5b87f; }
+.faction-card img { border: 1px solid var(--rim); image-rendering: pixelated; }
+.faction-card h3, .faction-card .faction-edge { color: var(--faction-accent); }
+.faction-edge { font-size: .9rem; font-weight: 650; }
+.map-card .capture { border: 0; border-bottom: 1px solid var(--rim); }
+.map-card img { aspect-ratio: 4 / 3; object-fit: contain; }
+.map-card > div, .guide-card { padding: 1rem; }
+.guide-note { max-width: 55rem; margin: 1.25rem 0 0; color: var(--quiet); }
+.guide-status { display: block; margin-top: .3rem; color: var(--accent); font-size: .875rem; font-weight: 600; }
+.gear-grid { align-items: start; }
+.guide-list { margin: .5rem 0 0; }
+.guide-list div { padding: .65rem 0; }
+.guide-list div + div { border-top: 1px solid var(--rim); }
+.guide-list dd { color: var(--quiet); margin: .1rem 0 0; }
+.guide-list dt { font-weight: 650; }
+.guide-section > .button { margin-top: 1.5rem; }
+
+@media (max-width: 60rem) {
+  .map-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 44rem) {
   .wrap, .masthead { width: calc(100% - 2rem); }
   .masthead { flex-wrap: wrap; padding-block: .65rem; }
+  .masthead nav { column-gap: .85rem; }
   .hero { background-position: center, center, 66% center; }
   .feature, .gallery-grid { grid-template-columns: 1fr; }
   .feature { gap: 1.25rem; padding-block: 2.5rem; }
+  .faction-grid, .guide-pairs, .map-grid { grid-template-columns: 1fr; }
 }
