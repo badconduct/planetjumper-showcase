@@ -172,7 +172,8 @@
       ${stats([["HP",`${kit.hp}/${kit.maxHP}`],["Armor",campaign.suit ? `${faction().suit} ${kit.armor}/${kit.maxArmor}` : "No armor fitted"],
         ["Bullets / Shells",`${kit.bullets} / ${kit.shells}`],["Load / Weapons",`${kit.load}/${kit.limit} · ${kit.weapons}/4`]])}
       <p class="${warning ? "warn" : "accent"}">${warning || "Ready to deploy"}</p>
-      <div class="list short">${row("Deploy","deploy","","",{disabled:Boolean(r.blocker(campaign)),kind:"action"})}
+      <div class="list short">${campaign.pending ? link("Review weapon","salvage") :
+        row("Deploy","deploy","","",{disabled:Boolean(r.blocker(campaign)),kind:"action"})}
       ${link("Open Loadout","loadout")}${link("Service Bay","service")}${backButton()}</div>`,"stack scroll"));
   }
 

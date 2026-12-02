@@ -88,6 +88,7 @@
 
   function blocker(c) {
     const kit = loadout(c);
+    if (c.pending) return "Review recovered weapon";
     if (!c.hp) return "Clinic treatment needed";
     if (kit.load > kit.limit) return "Loadout exceeds its limits";
     if (c.suit && !c.armor) return "Suit broken";
