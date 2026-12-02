@@ -3,12 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A PlanetJumper manual covering the four factions, galaxy progression, maps, enemies, contracts, gear and abilities.">
+  <meta name="description" content="A PlanetJumper manual covering the history of Hearth and its rival factions, galaxy progression, enemies, contracts and gear.">
   <title>Field Guide · PlanetJumper</title>
   <link rel="stylesheet" href="style.css">
-  <script defer src="preview/data.js"></script>
-  <script defer src="preview/rules.js"></script>
-  <script defer src="field-guide.js"></script>
+  <!-- Refresh the stat cards with node scripts/render-field-guide.cjs. -->
 </head>
 <body>
   <header class="masthead">
@@ -27,6 +25,7 @@
         <h1>Field Guide</h1>
         <p>Four rivals divide the routes beyond Hearth. Pick your origin, learn who writes the contracts, and decide what to carry when you drop.</p>
         <nav class="guide-index" aria-label="Field guide sections">
+          <a href="#history">Backstory</a>
           <a href="#factions">Factions</a>
           <a href="#progression">Galaxy &amp; Economy</a>
           <a href="#maps">Maps</a>
@@ -34,10 +33,18 @@
           <a href="#missions">Missions</a>
           <a href="#gear">Gear</a>
           <a href="#abilities">Abilities</a>
+          <a href="#controls">Controls</a>
         </nav>
-        <noscript><p>Enable JavaScript to see the stat cards calculated from the Command Deck's game data.</p></noscript>
       </div>
     </div>
+
+    <section id="history" class="wrap guide-section">
+      <h2>How the Galaxy Split</h2>
+      <div class="history-copy">
+        <p>In the last years of the twentieth century, four colony charters financed the first jump lanes out of Sol. They left through Hearth, where ships took on fuel, spare parts and relief crews for the next hop. The colonies grew into rivals, but Hearth kept its docks neutral. All four still needed the port to get anything home.</p>
+        <p>A fleet battle could destroy a relay and strand every settlement beyond it. The charters hire freelance Jumpers to fight over the lanes a job at a time. A local contact might pay you to take back a relay, clear a cargo deck or recover a shipment nobody will admit to owning. You bring your own kit, pay for your repairs and keep whatever salvage the contract allows.</p>
+      </div>
+    </section>
 
     <section id="factions" class="wrap guide-section">
       <h2>Factions</h2>
@@ -50,9 +57,14 @@
           </div>
           <div>
             <h3>Vampires</h3>
-            <p>Old-money families rule orbital estates built to stay in eclipse. Freight lifts lead down to velvet-lined clubs where estate runners and aristocrats share the dance floor. Vampires cast no reflection.</p>
+            <p>The old families financed colony ships in exchange for docking rights and debts that outlived the original crews. They built their estates in permanent eclipse. Down in the clubs, estate runners swap favors, trade blood rations and take recovery jobs their patrons would never put the family seal on.</p>
             <p class="faction-edge">Fast movement and close-range fighting</p>
-            <dl class="guide-specs" data-rig="VAMPIRES"></dl>
+            <dl class="guide-specs" data-rig="VAMPIRES">
+              <div><dt>HP</dt><dd>85</dd></div>
+              <div><dt>Armor</dt><dd>75</dd></div>
+              <div><dt>Move</dt><dd>125%</dd></div>
+              <div><dt>Load</dt><dd>5/10</dd></div>
+            </dl>
           </div>
         </article>
         <article class="faction-card cyborgs">
@@ -62,9 +74,14 @@
           </div>
           <div>
             <h3>Cyborgs</h3>
-            <p>Shop-floor engineers and rebuilt athletes share a station of open gantries. The crew that fixes your prosthetic between shifts might field it against you in the shop league that night.</p>
+            <p>When a charter tried to take the prosthetics shop off the station payroll, its engineers and the company’s rebuilt athletes walked out together. They won the shop and turned the gantry floor into a league arena after shifts. Now the clubs sponsor crews and the shops compete to build the next rig worth sponsoring.</p>
             <p class="faction-edge">Balanced field rig and kill-charged repair</p>
-            <dl class="guide-specs" data-rig="CYBORGS"></dl>
+            <dl class="guide-specs" data-rig="CYBORGS">
+              <div><dt>HP</dt><dd>100</dd></div>
+              <div><dt>Armor</dt><dd>95</dd></div>
+              <div><dt>Move</dt><dd>100%</dd></div>
+              <div><dt>Load</dt><dd>6/13</dd></div>
+            </dl>
           </div>
         </article>
         <article class="faction-card daybreak">
@@ -74,9 +91,14 @@
           </div>
           <div>
             <h3>Daybreak League</h3>
-            <p>The League runs rescue crews like varsity teams. Its pilots turn up in spotless white armor, haul you out of trouble on camera, and spend the ride home explaining how they'd run your station.</p>
+            <p>A relay collapse made the League famous. Its white-armored cadets got a station’s crew out alive while the whole sector watched. Sponsors paid for a bigger fleet, and the League turned its goodwill into control over emergency lanes. It still sends help when the call comes in. It also expects a say in how you run the station afterward.</p>
             <p class="faction-edge">Heavy protection and a hard-hitting charge</p>
-            <dl class="guide-specs" data-rig="DAYBREAK"></dl>
+            <dl class="guide-specs" data-rig="DAYBREAK">
+              <div><dt>HP</dt><dd>120</dd></div>
+              <div><dt>Armor</dt><dd>120</dd></div>
+              <div><dt>Move</dt><dd>85%</dd></div>
+              <div><dt>Load</dt><dd>8/16</dd></div>
+            </dl>
           </div>
         </article>
         <article class="faction-card gravborn">
@@ -86,9 +108,14 @@
           </div>
           <div>
             <h3>Gravborn</h3>
-            <p>Descended from high-gravity miners, these punk salvage clans trade and forge whatever they can pull from a wreck. They weld donor hulls into stations and turn the empty cargo bays into gig venues.</p>
+            <p>The deep-gravity mines used to pay crews in credit they could spend only at company docks. During a strike the miners took the ore tugs and welded them into a port of their own. Their descendants haggle hard, share repair patterns and run gigs in the old cargo holds. They’ll hire a Jumper to bring a seized ship back before its owner can strip it for parts.</p>
             <p class="faction-edge">Field repairs and reusable gear</p>
-            <dl class="guide-specs" data-rig="GRAVBORN"></dl>
+            <dl class="guide-specs" data-rig="GRAVBORN">
+              <div><dt>HP</dt><dd>90</dd></div>
+              <div><dt>Armor</dt><dd>80</dd></div>
+              <div><dt>Move</dt><dd>110%</dd></div>
+              <div><dt>Load</dt><dd>6/13</dd></div>
+            </dl>
           </div>
         </article>
       </div>
@@ -115,6 +142,10 @@
         <li><strong class="quality-yellow">Yellow · Rare</strong><span>Planned rolls with two or three modifiers.</span></li>
         <li><strong class="quality-gold">Gold · Unique</strong><span>Planned signature properties alongside two or three modifiers.</span></li>
       </ul>
+      <aside class="story-teaser" aria-labelledby="hearth-teaser">
+        <h3 id="hearth-teaser">Hearth has stopped answering</h3>
+        <p>In a later chapter, Ivo Rook’s routine security report cuts off mid-sentence. Hearth goes quiet. Then its overdue freighters start arriving at neighboring ports with their radios off.</p>
+      </aside>
     </section>
 
     <section id="maps" class="wrap guide-section">
@@ -193,7 +224,7 @@
       </div>
 
       <h3 class="guide-subhead">Boss concepts</h3>
-      <p class="guide-lead">These are encounter designs. The Vampire bosses have an in-engine sprite preview, and the campaign boss fights are still planned.</p>
+      <p class="guide-lead">Campaign boss fights are planned. The Vampire trio has an in-engine sprite test, and the Daybreak and Gravborn sheets show their boss designs at Doom scale.</p>
       <div class="progression-layout">
         <figure>
           <a class="capture" href="assets/enemies/vampire-bosses.png"><img src="assets/enemies/vampire-bosses.png" alt="The Doorman, Mother Vesper and the Eclipse Heir in an engine art test" loading="lazy"></a>
@@ -205,6 +236,16 @@
           <div><dt>Daybreak League</dt><dd>Captain Halcyon runs a broadcast rescue drill. The Homecoming Queen fights from a victory float. The Commissioner signals arena hazards from the booth.</dd></div>
           <div><dt>Gravborn</dt><dd>Auntie Clamp drives a scrap loader. Feedback Saint sends shockwaves through a cargo stage. Old Man Anchor drags a chain beneath a stripped hull.</dd></div>
         </dl>
+      </div>
+      <div class="guide-pairs boss-studies">
+        <figure>
+          <a class="capture" href="assets/enemies/daybreak-study.png"><img src="assets/enemies/daybreak-study.png" alt="Daybreak sprite study featuring Captain Halcyon, the Homecoming Queen and the Commissioner in normal and dim light" loading="lazy" width="1720" height="685"></a>
+          <figcaption>Daybreak League · Sprite study</figcaption>
+        </figure>
+        <figure>
+          <a class="capture" href="assets/enemies/gravborn-study.png"><img src="assets/enemies/gravborn-study.png" alt="Gravborn sprite study featuring Auntie Clamp, Feedback Saint and Old Man Anchor in normal and dim light" loading="lazy" width="1720" height="685"></a>
+          <figcaption>Gravborn · Sprite study</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -230,26 +271,53 @@
       <div class="guide-pairs">
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjvecl-thumb.png" alt="" loading="lazy"></div>
-          <div><h4>Eclipse Suit</h4><p>Light Vampire body armor for a fast kit.</p><dl class="guide-specs" data-suit="VAMPIRES"></dl></div>
+          <div><h4>Eclipse Suit</h4><p>Light Vampire body armor for a fast kit.</p><dl class="guide-specs" data-suit="VAMPIRES">
+            <div><dt>Durability</dt><dd>75</dd></div>
+            <div><dt>Armor DR</dt><dd>39%</dd></div>
+            <div><dt>Load</dt><dd>2</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjcfst-thumb.png" alt="" loading="lazy"></div>
-          <div><h4>Workshop Suit</h4><p>Cyborg armor with balanced protection and mobility.</p><dl class="guide-specs" data-suit="CYBORGS"></dl></div>
+          <div><h4>Workshop Suit</h4><p>Cyborg armor with balanced protection and mobility.</p><dl class="guide-specs" data-suit="CYBORGS">
+            <div><dt>Durability</dt><dd>95</dd></div>
+            <div><dt>Armor DR</dt><dd>39%</dd></div>
+            <div><dt>Load</dt><dd>3</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjdfst-thumb.png" alt="" loading="lazy"></div>
-          <div><h4>Rescue Suit</h4><p>Daybreak's heavy armor soaks up the most wear.</p><dl class="guide-specs" data-suit="DAYBREAK"></dl></div>
+          <div><h4>Rescue Suit</h4><p>Daybreak's heavy armor soaks up the most wear.</p><dl class="guide-specs" data-suit="DAYBREAK">
+            <div><dt>Durability</dt><dd>120</dd></div>
+            <div><dt>Armor DR</dt><dd>46%</dd></div>
+            <div><dt>Load</dt><dd>4</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjgfst-thumb.png" alt="" loading="lazy"></div>
-          <div><h4>Breaker Suit</h4><p>Gravborn mining armor with more mobility than the heavier suits.</p><dl class="guide-specs" data-suit="GRAVBORN"></dl></div>
+          <div><h4>Breaker Suit</h4><p>Gravborn mining armor with more mobility than the heavier suits.</p><dl class="guide-specs" data-suit="GRAVBORN">
+            <div><dt>Durability</dt><dd>80</dd></div>
+            <div><dt>Armor DR</dt><dd>34%</dd></div>
+            <div><dt>Load</dt><dd>3</dd></div>
+          </dl></div>
+        </article>
+        <article class="guide-card equipment-card">
+          <div class="equipment-tile"><img src="preview/art/pjgfou-thumb.png" alt="" loading="lazy"></div>
+          <div><h4>Foundry Utility Suit <span class="guide-status">Fitting prototype</span></h4><p>An earlier test suit for modular fittings. The catalog proposes a utility-focused version.</p></div>
         </article>
       </div>
 
       <div class="guide-pairs gear-details">
         <article class="guide-card">
           <h3>Helmet and boot sets</h3>
-          <p>The build currently uses Surveyor H-2 and Coilglass H-7 helmets plus Springheel and Anchor boots. The full faction sets below include planned pieces.</p>
+          <p>Current prototype fittings</p>
+          <div class="fitting-icons">
+            <figure><div class="equipment-tile"><img src="preview/art/pjdh2-thumb.png" alt="" loading="lazy"></div><figcaption>Surveyor H-2</figcaption></figure>
+            <figure><div class="equipment-tile"><img src="preview/art/pjch7-thumb.png" alt="" loading="lazy"></div><figcaption>Coilglass H-7</figcaption></figure>
+            <figure><div class="equipment-tile"><img src="preview/art/pjvspr-thumb.png" alt="" loading="lazy"></div><figcaption>Springheel Boots</figcaption></figure>
+            <figure><div class="equipment-tile"><img src="preview/art/pjdanc-thumb.png" alt="" loading="lazy"></div><figcaption>Anchor Boots</figcaption></figure>
+          </div>
+          <p>The full faction sets below include planned pieces.</p>
           <dl class="guide-list">
             <div><dt>Vampires</dt><dd>Nocturne Visor, Eclipse Suit, Springheel Boots</dd></div>
             <div><dt>Cyborgs</dt><dd>Coilglass H-7, Workshop Suit, Trackframe Greaves</dd></div>
@@ -261,10 +329,10 @@
           <h3>Armor modules</h3>
           <p>Fit a module into intact body armor. Bonuses are percentage-point changes to Move or Armor DR.</p>
           <dl class="guide-list">
-            <div><dt>Servo module</dt><dd data-module="arena.servo"></dd></div>
-            <div><dt>Bastion liner</dt><dd data-module="hearth.bastion"></dd></div>
-            <div><dt>Runner linkage</dt><dd data-module="cinder.runner"></dd></div>
-            <div><dt>Tread braces</dt><dd data-module="cinder.braces"></dd></div>
+            <div><dt>Servo module</dt><dd data-module="arena.servo">+10 Move</dd></div>
+            <div><dt>Bastion liner</dt><dd data-module="hearth.bastion">+8 Armor DR</dd></div>
+            <div><dt>Runner linkage</dt><dd data-module="cinder.runner">+15 Move · −4 Armor DR</dd></div>
+            <div><dt>Tread braces</dt><dd data-module="cinder.braces">+6 Move · +3 Armor DR</dd></div>
           </dl>
         </article>
       </div>
@@ -274,34 +342,88 @@
       <div class="guide-pairs">
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjic1.png" alt="" loading="lazy"></div>
-          <div><h4>Vesper Pistol</h4><p>Light Vampire sidearm with a quick magazine reload.</p><dl class="guide-specs" data-weapon="vesper-pistol"></dl></div>
+          <div><h4>Vesper Pistol</h4><p>Light Vampire sidearm with a quick magazine reload.</p><dl class="guide-specs" data-weapon="vesper-pistol">
+            <div><dt>Load</dt><dd>1</dd></div>
+            <div><dt>Damage</dt><dd>10–16</dd></div>
+            <div><dt>Range</dt><dd>18 m</dd></div>
+            <div><dt>Magazine</dt><dd>14</dd></div>
+            <div><dt>Reload</dt><dd>1.00 s</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjic3.png" alt="" loading="lazy"></div>
-          <div><h4>Coil Pistol</h4><p>Cyborg sidearm with a deep magazine and quick follow-up shots.</p><dl class="guide-specs" data-weapon="coil-pistol"></dl></div>
+          <div><h4>Coil Pistol</h4><p>Cyborg sidearm with a deep magazine and quick follow-up shots.</p><dl class="guide-specs" data-weapon="coil-pistol">
+            <div><dt>Load</dt><dd>1</dd></div>
+            <div><dt>Damage</dt><dd>11–17</dd></div>
+            <div><dt>Range</dt><dd>19 m</dd></div>
+            <div><dt>Magazine</dt><dd>18</dd></div>
+            <div><dt>Reload</dt><dd>1.20 s</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjic4.png" alt="" loading="lazy"></div>
-          <div><h4>Cadet Pistol</h4><p>Precise Daybreak sidearm with long reach and a small magazine.</p><dl class="guide-specs" data-weapon="cadet-pistol"></dl></div>
+          <div><h4>Cadet Pistol</h4><p>Precise Daybreak sidearm with long reach and a small magazine.</p><dl class="guide-specs" data-weapon="cadet-pistol">
+            <div><dt>Load</dt><dd>2</dd></div>
+            <div><dt>Damage</dt><dd>22–30</dd></div>
+            <div><dt>Range</dt><dd>28 m</dd></div>
+            <div><dt>Magazine</dt><dd>7</dd></div>
+            <div><dt>Reload</dt><dd>2.20 s</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjic2.png" alt="" loading="lazy"></div>
-          <div><h4>Rivet Pistol</h4><p>Hard-hitting Gravborn sidearm built for close work.</p><dl class="guide-specs" data-weapon="rivet-pistol"></dl></div>
+          <div><h4>Rivet Pistol</h4><p>Hard-hitting Gravborn sidearm built for close work.</p><dl class="guide-specs" data-weapon="rivet-pistol">
+            <div><dt>Load</dt><dd>1</dd></div>
+            <div><dt>Damage</dt><dd>15–22</dd></div>
+            <div><dt>Range</dt><dd>15 m</dd></div>
+            <div><dt>Magazine</dt><dd>8</dd></div>
+            <div><dt>Reload</dt><dd>1.31 s</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile enhanced"><img src="preview/art/pjic1.png" alt="" loading="lazy"></div>
-          <div><h4>Cinder Vesper <span class="quality-blue">· Blue</span></h4><p>Hits harder than the starter Vesper and trades away magazine capacity.</p><dl class="guide-specs" data-weapon="cinder-vesper"></dl></div>
+          <div><h4>Cinder Vesper <span class="quality-blue">· Blue</span></h4><p>Hits harder than the starter Vesper and trades away magazine capacity.</p><dl class="guide-specs" data-weapon="cinder-vesper">
+            <div><dt>Load</dt><dd>2</dd></div>
+            <div><dt>Damage</dt><dd>17–25</dd></div>
+            <div><dt>Item level</dt><dd>6</dd></div>
+            <div><dt>Range</dt><dd>14 m</dd></div>
+            <div><dt>Magazine</dt><dd>8</dd></div>
+            <div><dt>Reload</dt><dd>1.40 s</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
           <div class="equipment-tile"><img src="preview/art/pjic5.png" alt="" loading="lazy"></div>
-          <div><h4>Shotgun <span class="guide-status">Combat prototype</span></h4><p>Close-range spread weapon that reloads a shell at a time. The named Gravborn shotgun in the planned catalog is the Breaker Scattergun.</p><dl class="guide-specs" data-weapon="shotgun"></dl></div>
+          <div><h4>Shotgun <span class="guide-status">Combat prototype</span></h4><p>Close-range spread weapon that reloads a shell at a time. The named Gravborn shotgun in the planned catalog is the Breaker Scattergun.</p><dl class="guide-specs" data-weapon="shotgun">
+            <div><dt>Load</dt><dd>3</dd></div>
+            <div><dt>Damage per pellet</dt><dd>3–10</dd></div>
+            <div><dt>Pellets</dt><dd>7</dd></div>
+            <div><dt>Tube</dt><dd>6</dd></div>
+            <div><dt>Reload</dt><dd>0.51 s/shell</dd></div>
+          </dl></div>
         </article>
         <article class="guide-card equipment-card">
-          <div class="equipment-tile heat-tile" aria-hidden="true">HEAT</div>
-          <div><h4>Laser Pistol</h4><p>Each shot builds heat in place of spending ammo. It cools while holstered and wears down while overheated.</p><dl class="guide-specs" data-weapon="laser-pistol"></dl></div>
+          <div class="equipment-tile"><img src="assets/laser-pistol.png" alt="Laser Pistol catalog icon" loading="lazy"></div>
+          <div><h4>Laser Pistol</h4><p>Each shot builds heat in place of spending ammo. It cools while holstered and wears down while overheated.</p><dl class="guide-specs" data-weapon="laser-pistol">
+            <div><dt>Load</dt><dd>1</dd></div>
+            <div><dt>Damage</dt><dd>13–19</dd></div>
+            <div><dt>Range</dt><dd>22 m</dd></div>
+            <div><dt>Heat per shot</dt><dd>+12</dd></div>
+            <div><dt>Cooling</dt><dd>18/s</dd></div>
+            <div><dt>Overheat</dt><dd>100</dd></div>
+            <div><dt>Ready again</dt><dd>60</dd></div>
+          </dl></div>
         </article>
       </div>
       <p class="guide-note"><strong>Planned weapon families.</strong> Blades, automatics, rifles and heavy launchers broaden the arsenal. Energy variants use the same four weapon slots.</p>
+
+      <h3 class="guide-subhead">Standard ammo allowances</h3>
+      <p class="guide-lead">Cartridges and shells are in the combat build. The counts below include loaded rounds. Cells and ordnance are planned for other weapon families, while the current Laser Pistol runs on heat alone.</p>
+      <ul class="quality-list">
+        <li><strong>Cartridge · 80</strong><span>Standard sidearm supply.</span></li>
+        <li><strong>Shell · 24</strong><span>Shotgun supply.</span></li>
+        <li><strong>Cell · 30</strong><span>Planned supply for compatible energy weapons.</span></li>
+        <li><strong>Ordnance · 10</strong><span>Planned supply for heavy launchers.</span></li>
+      </ul>
 
       <h3 class="guide-subhead">Specialty ammo <span class="guide-status">Planned</span></h3>
       <p class="guide-lead">Each compatible weapon slot would select one ammo type for the sortie. The Service Bay refills standard rounds. Specialty packs are planned for Market stock and salvage.</p>
@@ -311,6 +433,13 @@
         <li><strong>Cryo</strong><span>Can freeze eligible enemies briefly.</span></li>
         <li><strong>Arc</strong><span>Ion rounds for pressuring shields and powered equipment.</span></li>
       </ul>
+
+      <h3 class="guide-subhead">Utilities <span class="guide-status">Planned</span></h3>
+      <div class="map-grid">
+        <article class="guide-card"><h4>Personal shields</h4><p>Fit a rechargeable buffer before armor takes a hit. The Bloodveil Ward design lets a successful Bite shorten its recharge delay.</p></article>
+        <article class="guide-card"><h4>Deployables</h4><p>Bring a Scrap Turret to cover a lane or a Weld Barrier to put cover where you need it.</p></article>
+        <article class="guide-card"><h4>Consumables</h4><p>Carry armor patches and medkits for recovery, or grenades and mines to control a route.</p></article>
+      </div>
     </section>
 
     <section id="abilities" class="wrap guide-section">
@@ -323,6 +452,22 @@
         <article class="guide-card"><h3>Field Repair <span class="guide-status">Gravborn</span></h3><p>Patch worn armor during a mission and get more from repair gear.</p></article>
         <article class="guide-card"><h3>Shield Pulse <span class="guide-status">Shared unlock</span></h3><p>Clear Hearth to learn a shared ability designed to raise a temporary shield.</p></article>
       </div>
+    </section>
+
+    <section id="controls" class="wrap guide-section">
+      <h2>Controls &amp; Platform</h2>
+      <p class="guide-lead">These are the native build’s combat controls. The browser Command Deck lets you try campaign management and simulated sorties.</p>
+      <dl class="guide-specs controls-list">
+        <div><dt>Move</dt><dd>WASD</dd></div>
+        <div><dt>Turn and fire</dt><dd>Mouse and left click</dd></div>
+        <div><dt>Use</dt><dd>E</dd></div>
+        <div><dt>Reload</dt><dd>R</dd></div>
+        <div><dt>Weapon slots</dt><dd>1–4</dd></div>
+        <div><dt>Automap</dt><dd>Tab</dd></div>
+        <div><dt>Vampire Bite</dt><dd>Q</dd></div>
+        <div><dt>Extract</dt><dd>F10 at the marked pad</dd></div>
+      </dl>
+      <p class="guide-note">PlanetJumper is built for Windows 11 and Windows 98SE. Cinder Survey and Hunt ran on both, including a test on physical Windows 98SE hardware.</p>
       <a class="button" href="preview/index.html">Try the Command Deck</a>
     </section>
   </main>

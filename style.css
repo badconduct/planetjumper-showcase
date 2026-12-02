@@ -77,6 +77,10 @@ footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-w
 .guide-section { padding-block: clamp(2.5rem, 5vw, 3.5rem); }
 .guide-section + .guide-section { border-top: 1px solid var(--rim); }
 .guide-lead { max-width: 55rem; color: var(--quiet); margin: 0 0 1.5rem; }
+.history-copy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; max-width: 60rem; color: var(--quiet); }
+.history-copy p { margin: 0; }
+.story-teaser { margin-top: 1.5rem; padding: 1rem; border-left: 2px solid #efa293; background: #25181d; }
+.story-teaser p { margin: .45rem 0 0; color: var(--quiet); }
 .guide h3 { font-size: 1.2rem; line-height: 1.2; margin: 0; }
 .guide .guide-subhead { margin: 1.75rem 0 .6rem; }
 .guide h4 { font-size: 1.05rem; line-height: 1.3; margin: 0; }
@@ -124,6 +128,8 @@ footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-w
 .guide-list dt { font-weight: 650; }
 .boss-list { margin: 0; }
 .boss-list div:first-child { padding-top: 0; }
+.boss-studies { margin-top: 1.25rem; }
+.boss-studies figcaption { color: var(--quiet); font-size: .9rem; }
 .enemy-card.vampires { --sprite-sheet: url("assets/enemies/vampires.png"); }
 .enemy-card.cyborgs { --sprite-sheet: url("assets/enemies/cyborgs.png"); }
 .enemy-card.daybreak { --sprite-sheet: url("assets/enemies/daybreak.png"); }
@@ -152,9 +158,10 @@ footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-w
 }
 .equipment-tile img { width: auto; max-width: 100%; max-height: 4.5rem; image-rendering: pixelated; }
 .equipment-tile.enhanced { border-color: #7297bf; }
-.heat-tile { color: var(--accent); font-size: .875rem; font-weight: 750; }
+.fitting-icons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-block: .75rem; }
+.fitting-icons figcaption { font-size: .875rem; }
 .guide-specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: .35rem; margin: .8rem 0 0; }
-.guide-specs:empty { display: none; }
+.controls-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .guide-specs div { min-width: 0; background: #110e15; border: 1px solid var(--rim); padding: .3rem .45rem; }
 .guide-specs dt { font-size: .875rem; color: var(--quiet); }
 .guide-specs dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 700; }
@@ -172,7 +179,8 @@ footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-w
   .hero { background-position: center, center, 66% center; }
   .feature, .gallery-grid { grid-template-columns: 1fr; }
   .feature { gap: 1.25rem; padding-block: 2.5rem; }
-  .faction-card, .guide-pairs, .map-grid, .progression-layout { grid-template-columns: 1fr; }
+  .faction-card, .guide-pairs, .map-grid, .progression-layout, .history-copy { grid-template-columns: 1fr; }
   .origin-portraits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .equipment-card .guide-specs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.5rem), 1fr)); }
+  .controls-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
