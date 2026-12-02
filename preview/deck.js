@@ -91,8 +91,8 @@
         ${[0,1].map((i) => `<button type="button" data-action="gender" data-value="${i}" aria-pressed="${gender === i}" class="${gender === i ? "active" : ""}">${i ? "Female" : "Male"}</button>`).join("")}
       </div>
       <p>${esc(o.starter)}</p><p class="accent">Ability: ${ability.name}</p>
-      <p>HP ${o.hp} &nbsp; Armor ${o.durability} &nbsp; Speed ${o.move}% &nbsp; Load ${o.limit}</p>`,"stack scroll"),
-      panel(`${pic(o.portrait+(gender ? "F" : ""),o.name,"portrait")}<p class="accent">${o.focus}</p>`,"stack")),"setup");
+      ${stats([["HP",o.hp],["Armor",o.durability],["Speed",`${o.move}%`],["Load",o.limit]])}`,"stack"),
+      panel(`${pic(o.portrait+(gender ? "F" : ""),o.name,"portrait")}<p class="accent">${o.focus}</p>`,"stack")),"setup origin-setup");
   }
 
   function home() {

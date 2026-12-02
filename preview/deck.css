@@ -6,13 +6,15 @@
 @font-face{font-family:Rescue;src:url("art/BarlowCondensed-SemiBoldItalic.ttf");font-style:italic;font-display:swap}
 
 *{box-sizing:border-box}
+:root{--preview-width:640px}
 body{margin:0;background:#100e13;color:#f4eadc;font:1rem/1.5 system-ui,sans-serif}
-.preview-bar,.browser-note{width:min(96%,800px);margin-inline:auto;color:#c4b4a5}
+.preview-bar,.browser-note,.viewport{width:min(96%,var(--preview-width));margin-inline:auto}
+.preview-bar,.browser-note{color:#c4b4a5}
 .preview-bar{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;flex-wrap:wrap;padding:.8rem 0}
 .preview-bar a{color:#ffc486;font-weight:700;text-decoration:none}
 .preview-bar p,.browser-note{margin-block:0}
 .browser-note{padding-block:.55rem;font-size:.9rem}
-.viewport{margin-inline:auto;width:min(100%,800px);aspect-ratio:4/3;position:relative;background:#101821;overflow:hidden}
+.viewport{aspect-ratio:4/3;position:relative;background:#101821;overflow:hidden}
 .deck{--panel:#13222aeb;--edge:#41606c;--focus:#2e4658;--nav:#172b35ef;--accent:#91dada;
   --gold:#ffca7f;--ink:#edede0;--quiet:#b8c6c7;--space:#101820;--header:PJHead;
   position:absolute;inset:0 auto auto 0;width:640px;height:480px;transform-origin:top left;
@@ -77,10 +79,14 @@ button:disabled.selected{opacity:1}
 @keyframes orbit{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.title-station{animation:none}}
 .setup .panel{padding:13px 17px}
+.page.origin-setup{top:64px}
+.origin-setup .stack{gap:6px}
 .picker{padding:0;display:grid;align-content:start;gap:4px}
 .portrait{width:236px;max-height:244px;object-fit:contain;align-self:center;border:1px solid var(--edge)}
 .gender{display:flex;gap:4px;margin:8px 0}
+.origin-setup .gender{margin:4px 0}
 .gender button{flex:1;padding:3px 8px}
+.origin-setup .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
 
 .system-panels{display:grid;grid-template-columns:376px 1fr;gap:0;flex:1;min-height:0}
 .chart{position:relative;width:376px;height:308px;border:1px solid var(--edge);background-image:var(--chart);background-size:cover}
