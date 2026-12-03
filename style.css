@@ -41,6 +41,7 @@ nav a:hover { color: var(--accent); }
 h1 { margin: .08em 0 .25em; font-size: clamp(3.4rem, 11.5vw, 9rem); text-transform: uppercase; letter-spacing: -.025em; }
 .pitch { margin: 0; font-size: clamp(1.2rem, 2.8vw, 1.65rem); font-weight: 650; }
 .summary { max-width: 34rem; color: var(--quiet); }
+.preview-note { margin: .85rem 0 0; color: var(--quiet); font-size: .875rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
 .button { display: inline-block; background: var(--accent); border: 1px solid var(--accent); color: #191016; font-weight: 700; padding: .62rem 1rem; text-decoration: none; }
 .button.secondary { color: var(--ink); background: #120d16b9; }
@@ -56,6 +57,8 @@ figcaption { margin-top: .4rem; }
 .capture:hover { border-color: var(--accent); }
 .capture img { image-rendering: pixelated; }
 .gallery .capture img { aspect-ratio: 4 / 3; object-fit: contain; }
+.development { border-top: 1px solid var(--rim); }
+.development h3 { margin: 0; font-size: 1.2rem; line-height: 1.2; }
 footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-wrap: wrap; color: var(--quiet); padding-block: 1.3rem; border-top: 1px solid var(--rim); font-size: .9rem; }
 
 .guide-link, .masthead a[aria-current="page"] { color: var(--accent); }
@@ -88,6 +91,7 @@ footer { display: flex; justify-content: space-between; gap: .75rem 2rem; flex-w
 .faction-grid, .guide-pairs, .map-grid { display: grid; gap: 1rem; }
 .faction-grid, .guide-pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .map-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.station-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .faction-card, .guide-card, .map-card { border: 1px solid var(--rim); background: #1a151b; }
 .faction-card {
   display: grid;
