@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A PlanetJumper manual covering the history of Hearth and its rival factions, galaxy progression, enemies, contracts and gear.">
   <title>Field Guide · PlanetJumper</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261211">
   <!-- Refresh the stat cards with node scripts/render-field-guide.cjs. -->
 </head>
 <body>
@@ -128,7 +128,7 @@
         <a class="capture" href="assets/star-map.png?v=8c48be3b"><img src="assets/star-map.png?v=8c48be3b" width="640" height="480" alt="The Vampire Star Systems screen showing four faction territories and Cinder at Star Level 6" loading="lazy"></a>
         <div>
           <h3>Routes and rank</h3>
-          <p class="guide-note">The star chart doubles as a skill tree. Start at level 1 Hearth and jump one connected route at a time. Cross-links let you switch faction branches, and you can pass through uncleared worlds or jump back to earlier ports. Star Level runs from 1 to 50 and sets the threat, pay and the level of mission drops.</p>
+          <p class="guide-note">The star chart doubles as a skill tree. Start at Hearth, level 1. The chart connects 50 worlds by 68 routes. Make one jump at a time. Cross-links let you switch faction branches, and you can pass through uncleared worlds or jump back to earlier ports. Star Level runs from 1 to 50 and sets the threat, pay and the level of mission drops.</p>
           <p class="guide-note">Finish every contract on a planet's board to collect its one-time <strong>+1 max HP</strong> and advance one Mercenary Rank. Each rank adds <strong>+2 max HP</strong> and <strong>+1 suit durability</strong>, so a board clear that raises your rank adds 3 max HP in total. An eligible equipped Grey kit can also be refitted up to the new rank.</p>
         </div>
       </div>
@@ -151,56 +151,86 @@
 
     <section id="maps" class="wrap guide-section">
       <h2>Maps</h2>
-      <p class="guide-lead">The screenshots show the native Chocolate Doom build. Cinder is part of the campaign. Frost, Drylands, Jungle, Urban, Lunar and the four station layouts are playable in separate development builds. Selected layouts will join the five-planet chapter.</p>
-      <h3 class="guide-subhead">Surface Hunts</h3>
-      <p class="guide-lead">Track three marked guards and reach the extraction pad. Optional enemy groups can be avoided, so each terrain offers a choice of routes.</p>
-      <div class="map-grid">
+      <p class="guide-lead">The contract tells you what to do. The location changes how you get there. These 13 ground locations and four orbital stations were captured in Chocolate Doom. Open any image for a full-size view.</p>
+      <nav class="atlas-nav" aria-label="Map regions">
+        <a href="#cinder">Cinder</a><a href="#drylands">Drylands</a><a href="#frost">Frost</a><a href="#cityworld">Cityworld</a><a href="#frontier">Jungle &amp; Lunar</a><a href="#stations">Stations</a>
+      </nav>
+      <h3 class="guide-subhead" id="cinder">Cinder</h3>
+      <p class="guide-lead">The caldera is on the campaign board. The Foundry runs separately as a three-key mission.</p>
+      <div class="guide-pairs">
         <article class="map-card">
-          <a class="capture" href="assets/environments/cinder-hunt.png"><img src="assets/environments/cinder-hunt.png" width="640" height="480" alt="A first-person Hunt view of basalt ledges at the Cinder caldera" loading="lazy"></a>
-          <div>
-            <h3>Cinder Caldera</h3>
-            <p>Lava channels and cliff walls frame an open volcanic basin. Ruins, shelters and high ground give you cover and landmarks. Hunt, Survey and Holdout use the same terrain for different jobs.</p>
-          </div>
+          <a class="capture" href="assets/environments/cinder-hunt.png"><img src="assets/environments/cinder-hunt.png" width="640" height="480" alt="Basalt ledges and lava across the Cinder caldera" loading="lazy"></a>
+          <div><h4>Caldera</h4><p>One basin, three contracts. Hunt the guards from Pad A, survey the shelter from Pad B, or defend the landing site in Holdout.</p></div>
         </article>
         <article class="map-card">
-          <a class="capture" href="assets/environments/frost-hunt.png"><img src="assets/environments/frost-hunt.png" width="640" height="480" alt="Chocolate Doom Hunt on a snowfield with pines and an ice outpost" loading="lazy"></a>
-          <div>
-            <h3>Frost · Ice Outpost</h3>
-            <p>Find one of two crossings over the ice rift. A blinking drone, frozen figures and snow-covered pines mark the approaches.</p>
-          </div>
-        </article>
-        <article class="map-card">
-          <a class="capture" href="assets/environments/drylands-hunt.png"><img src="assets/environments/drylands-hunt.png" width="640" height="480" alt="Sandstone cliffs enclosing the dry approach to a desert relay" loading="lazy"></a>
-          <div>
-            <h3>Drylands · Desert Relay</h3>
-            <p>A dry wash threads between sandstone ridges. The relay shelter gives cover off the main route.</p>
-          </div>
-        </article>
-        <article class="map-card">
-          <a class="capture" href="assets/environments/jungle-hunt.png"><img src="assets/environments/jungle-hunt.png" width="640" height="480" alt="A jungle Hunt through the wet Overgrown Colony with a treetop horizon" loading="lazy"></a>
-          <div>
-            <h3>Jungle · Overgrown Colony</h3>
-            <p>Take raised paths around a flooded settlement. A roofed service hut breaks up the route.</p>
-          </div>
-        </article>
-        <article class="map-card">
-          <a class="capture" href="assets/environments/urban-hunt.png"><img src="assets/environments/urban-hunt.png" width="640" height="480" alt="Street-level view of warehouse plating and a freight door in the Cargo District" loading="lazy"></a>
-          <div>
-            <h3>Urban · Cargo District</h3>
-            <p>Use alleys to move between parallel streets and freight yards, where the sightlines open up.</p>
-          </div>
-        </article>
-        <article class="map-card">
-          <a class="capture" href="assets/environments/lunar-hunt.png"><img src="assets/environments/lunar-hunt.png" width="640" height="480" alt="Lunar excavation buildings rising above gray regolith under a black sky" loading="lazy"></a>
-          <div>
-            <h3>Lunar · Crater Mine</h3>
-            <p>A haul road skirts the crater rim and leads past an excavation terrace and a pressure shelter.</p>
-          </div>
+          <a class="capture" href="assets/environments/cinder-foundry.png"><img src="assets/environments/cinder-foundry.png" width="640" height="480" alt="Molten metal below a steel walkway inside the foundry" loading="lazy"></a>
+          <div><h4>Foundry</h4><p>Follow the keys from the loading yard through the furnace hall. A Linebacker guards the last key near the control room.</p></div>
         </article>
       </div>
+      <h3 class="guide-subhead" id="drylands">Drylands</h3>
+      <p class="guide-lead">Map tests · Run the same route in opposite directions. Hunt ends at the far pad after three marked kills. Survey starts there and sends you back via the shelter.</p>
+      <div class="map-grid">
+        <article class="map-card">
+          <a class="capture" href="assets/environments/drylands-relay.png"><img src="assets/environments/drylands-relay.png" width="640" height="480" alt="Sunlit sandstone and a dry wash by the desert relay" loading="lazy"></a>
+          <div><h4>Desert Relay</h4><p>The dry wash gives you a low route past the Vampire patrols. Climb out to get your bearings at the relay.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/drylands-canyon.png"><img src="assets/environments/drylands-canyon.png" width="640" height="480" alt="A Gravborn fighter on the terraces above the canyon" loading="lazy"></a>
+          <div><h4>Canyon Settlement</h4><p>Climb the terraces to the covered cistern. The path around the east cliff leads to extraction.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/drylands-depot.png"><img src="assets/environments/drylands-depot.png" width="640" height="480" alt="Corrugated pump station beside a red dirt path with a Gravborn sentry" loading="lazy"></a>
+          <div><h4>Water Depot</h4><p>Cross the drained basin into the pump hall, or take the outside road to the relay yard.</p></div>
+        </article>
+      </div>
+      <h3 class="guide-subhead" id="frost">Frost</h3>
+      <p class="guide-lead">Map tests · Choose a Hunt in open snow, ice passages or a drilling plant.</p>
+      <div class="map-grid">
+        <article class="map-card">
+          <a class="capture" href="assets/environments/frost-outpost.png"><img src="assets/environments/frost-outpost.png" width="640" height="480" alt="Snow-covered pines sheltering the ice outpost" loading="lazy"></a>
+          <div><h4>Ice Outpost</h4><p>Pick one of two routes across the rift. Snowy pines break up the approach to the outpost.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/frost-cave.png"><img src="assets/environments/frost-cave.png" width="640" height="480" alt="Blue ice walls enclosing a steel shelter" loading="lazy"></a>
+          <div><h4>Ice Cave</h4><p>Two crossings span a single crevasse. Look for frozen figures and the blink of a survey drone in the ice.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/frost-borehole.png"><img src="assets/environments/frost-borehole.png" width="640" height="480" alt="A guard on the stepped gallery inside the drilling complex" loading="lazy"></a>
+          <div><h4>Borehole Complex</h4><p>The drill gallery gives sentries a long view. The maintenance passage offers a second approach.</p></div>
+        </article>
+      </div>
+      <h3 class="guide-subhead" id="cityworld">Cityworld</h3>
+      <p class="guide-lead">Map tests · Three elevations on a planet covered by one continuous city.</p>
+      <div class="map-grid">
+        <article class="map-card">
+          <a class="capture" href="assets/environments/cityworld-undercity.png"><img src="assets/environments/cityworld-undercity.png" width="640" height="480" alt="Green lights below the steel decks of the Undercity" loading="lazy"></a>
+          <div><h4>Undercity</h4><p>No sunlight reaches the bottom of Cityworld. Follow the strip lights beneath the service decks.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/cityworld-cargo.png"><img src="assets/environments/cityworld-cargo.png" width="640" height="480" alt="Neon storefronts and the blue skyline of the freight district at dusk" loading="lazy"></a>
+          <div><h4>Cargo District</h4><p>Dusk settles over the middle decks. Slip between shuttered shops or cross the exposed freight lanes.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/cityworld-gardens.png"><img src="assets/environments/cityworld-gardens.png" width="640" height="480" alt="White terraces and glass garden walls high above the city" loading="lazy"></a>
+          <div><h4>Sky Gardens</h4><p>The upper terraces have open skies and narrow bridges. A fall from the gardens ends the sortie.</p></div>
+        </article>
+      </div>
+      <h3 class="guide-subhead" id="frontier">Jungle &amp; Lunar</h3>
+      <p class="guide-lead">Map tests · Each region has one outdoor Hunt.</p>
+      <div class="guide-pairs">
+        <article class="map-card">
+          <a class="capture" href="assets/environments/jungle-hunt.png"><img src="assets/environments/jungle-hunt.png" width="640" height="480" alt="A wet settlement surrounded by jungle canopy" loading="lazy"></a>
+          <div><h4>Jungle · Overgrown Colony</h4><p>Take the raised paths around the floodwater. A roofed service hut breaks up the approach to the colony.</p></div>
+        </article>
+        <article class="map-card">
+          <a class="capture" href="assets/environments/lunar-hunt.png"><img src="assets/environments/lunar-hunt.png" width="640" height="480" alt="Excavation buildings on gray regolith beneath a black sky" loading="lazy"></a>
+          <div><h4>Lunar · Crater Mine</h4><p>A haul road skirts the crater rim and leads past an excavation terrace and a pressure shelter.</p></div>
+        </article>
+      </div>
+      <p class="guide-note">The ground plan covers seven ecosystems with three locations apiece. <a class="guide-link" href="index.html#pending">Temperate and the remaining sites are in planning.</a></p>
 
-      <h3 class="guide-subhead">Station Key Hunts</h3>
-      <p class="guide-lead">Find the cards, open the three pressure gates and beat the guardian for the last key. A single sun shines beyond each station. When you walk past a window, its frame slides across your view while the distant sun barely shifts. Compare the same heading from <a class="guide-link" href="assets/environments/vampire-window-left.png">the left</a> and <a class="guide-link" href="assets/environments/vampire-station.png">the right</a> side of the Vampire window.</p>
+      <h3 class="guide-subhead" id="stations">Station Key Hunts</h3>
+      <p class="guide-lead">Map tests · The station design follows the faction in control of the system. The campaign still uses the earlier Vampire corridors. Find the cards, open the three pressure gates and beat the guardian for the last key. A single sun shines beyond each station. When you walk past a window, its frame slides across your view while the distant sun barely shifts. Compare the same heading from <a class="guide-link" href="assets/environments/vampire-window-left.png">the left</a> and <a class="guide-link" href="assets/environments/vampire-station.png">the right</a> side of the Vampire window.</p>
       <div class="map-grid station-grid">
         <article class="map-card">
           <a class="capture" href="assets/environments/vampire-station.png"><img src="assets/environments/vampire-station.png" width="640" height="480" alt="The sun through a deep-set window in the dark Vampire gallery" loading="lazy"></a>
@@ -299,12 +329,12 @@
         <article class="guide-card"><h3>Proving Ground</h3><p>Hearth's first job. Take your starter kit into a firing range and eliminate a single hostile.</p></article>
         <article class="guide-card"><h3>Arena Waves</h3><p>Clear three escalating waves and recover the leaders' drops. The opposition changes across faction territory.</p></article>
         <article class="guide-card"><h3>Key Hunt</h3><p>Find the red and blue keys, defeat the guardian for the yellow key, and reach the far side of the final gate. Side passages can hide supply caches.</p></article>
-        <article class="guide-card"><h3>Cinder Survey</h3><p>Start at Pad B, reach the shelter, then extract at Pad A. Sentry patrols can be bypassed.</p></article>
-        <article class="guide-card"><h3>Cinder Hunt</h3><p>Track three marked guards across the caldera and extract at Pad B. The guard's crate holds a Cinder Vesper you can bring back for salvage review.</p></article>
-        <article class="guide-card"><h3>Cinder Holdout</h3><p>Fight three waves of Vesper Guards and fast-moving Velvet Razors around Pad A, then extract with what you recovered.</p></article>
+        <article class="guide-card"><h3>Survey</h3><p>Start at Pad B on Cinder, reach the shelter, then extract at Pad A. Sentry patrols can be bypassed.</p></article>
+        <article class="guide-card"><h3>Hunt</h3><p>On Cinder, track three marked guards across the caldera and extract at Pad B. The guard's crate holds a Cinder Vesper you can bring back for salvage review.</p></article>
+        <article class="guide-card"><h3>Holdout</h3><p>Fight three waves of Vesper Guards and fast-moving Velvet Razors around Cinder’s Pad A, then extract with what you recovered.</p></article>
       </div>
       <h3 class="guide-subhead">Extraction and salvage</h3>
-      <p class="guide-note">On a pad-based mission, finish the objectives and extract to earn pay, board credit and recovered loot. Extract early at the marked pad to bring back the field salvage you've collected. The contract stays open and pays nothing. If you die or abort away from the pad, you lose the field salvage. At Debrief, keep a recovered weapon or scrap it for credits.</p>
+      <p class="guide-note">On a pad-based mission, finish the objectives and extract to earn pay, board credit and recovered loot. Extract early at the marked pad to bring back the field salvage you've collected. The contract stays open and pays nothing. If you die or abort away from the pad, you lose the field salvage. At Debrief, keep the Cinder Vesper or scrap it for credits. It’s the first weapon to use this recovery system.</p>
     </section>
 
     <section id="gear" class="wrap guide-section">
@@ -514,7 +544,7 @@
         <div><dt>Vampire Bite</dt><dd>Q</dd></div>
         <div><dt>Extract</dt><dd>F10 at the marked pad</dd></div>
       </dl>
-      <p class="guide-note">Cinder Survey and Hunt ran on Windows 11 and physical Windows 98SE. The new surface and station map playtests were verified on Windows 11. They still need a physical Windows 98SE run.</p>
+      <p class="guide-note">Cinder Survey and Hunt ran on Windows 11 and physical Windows 98SE. The new ground and station tests ran on Windows 11. They still need a physical Windows 98SE run, along with Holdout and the full chapter.</p>
       <a class="button" href="preview/index.html">Try the Command Deck</a>
     </section>
   </main>
